@@ -26,12 +26,13 @@ cat out/entry.txt
 
 ## Verification
 
-- Entry A-fixed: ONE-POUND BANANA CAKE — 987 characters / 1006 bytes,
-  8 lines, no trailing newline — inside the 1–1000 character gate.
+- Entry G (v2): ONE-POUND BANANA CAKE — 995 characters / 1016 bytes,
+  9 lines, no trailing newline — inside the 1–1000 character gate.
 - `main.ts` (Node 22, standard library only). Run twice locally: exit 0 both
   times, output byte-identical
-  (sha256 `94443adc183ad78da5dd56730fd122984e8a7975afa1c4a36cc6c7367d03f161`).
-- Mika verdict: SIAP SUBMIT — candidate A wins the 3-way tournament 2–0
-  (margin 2 over B and C); fix #1 (explicit preheat, +14 characters) applied
-  and re-checked: preheat closes C's K1 edge and narrows its K2 edge, no
-  regression (see `MIKA-REPORT.md` and `MIKA-REPORT-RECHECK.md`).
+  (sha256 `b1be8377d66cf182acbab20ee1142f45ca4dd559e027d1775d8499d68a044fdd`).
+- Mika verdict: SIAP SUBMIT — candidate G beats A-fixed margin 2 (range 2–3),
+  no regression: fully numbered method 1–4 (K2 clarity, preheat first) plus
+  B's tasting line (K3 deliciousness); K1/K4/K5 intact (see
+  `MIKA-REPORT-V2.md` in the v2 workdir; v1 tournament reports in
+  `MIKA-REPORT.md` and `MIKA-REPORT-RECHECK.md`).
