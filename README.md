@@ -26,7 +26,10 @@ cat out/entry.txt
 
 ## Verification
 
-- Entry G (v2): ONE-POUND BANANA CAKE — 995 characters / 1016 bytes,
+- Entry J1d (v3, current): ONE-POUND BANANA CAKE — 998 characters / 1019 bytes,
+  9 lines, no trailing newline — inside the 1–1000 character gate.
+  Output sha256 `4a6a157d2e3559e94832c9dd89b76f59938977d8137637a82a87c375c19ceada`.
+- Entry G (v2, previous): ONE-POUND BANANA CAKE — 995 characters / 1016 bytes,
   9 lines, no trailing newline — inside the 1–1000 character gate.
 - `main.ts` (Node 22, standard library only). Run twice locally: exit 0 both
   times, output byte-identical
